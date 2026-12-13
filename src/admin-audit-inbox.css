@@ -1,0 +1,31 @@
+.ottimo-admin-inbox { max-width: 1180px; margin: 2rem auto 0; }
+.ottimo-admin-inbox__header { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; margin-bottom: 1.75rem; }
+.ottimo-admin-inbox__header h1 { margin: .25rem 0 .5rem; }
+.ottimo-admin-inbox__header p { max-width: 46rem; margin: 0; color: var(--color-text-muted, #56616d); }
+.ottimo-admin-inbox__refresh, .ottimo-admin-inbox__actions button, .ottimo-admin-inbox__dialog-actions button { min-height: 2.6rem; padding: .55rem .9rem; border: 1px solid var(--color-border, #cbd2d9); border-radius: .5rem; background: var(--color-surface, #fff); color: var(--color-text, #18212b); font: inherit; font-weight: 650; cursor: pointer; }
+.ottimo-admin-inbox__actions button:first-child, .ottimo-admin-inbox__dialog-actions button:last-child { border-color: var(--color-action, #125b50); background: var(--color-action, #125b50); color: #fff; }
+.ottimo-admin-inbox__actions .ottimo-admin-inbox__reject { color: #9b2828; border-color: #dfb4b4; background: #fff; }
+.ottimo-admin-inbox button:disabled { opacity: .58; cursor: wait; }
+.ottimo-admin-inbox__alert, .ottimo-admin-inbox__notice { padding: .85rem 1rem; margin: 0 0 1rem; border-radius: .55rem; }
+.ottimo-admin-inbox__alert { color: #762323; background: #fff0ef; border: 1px solid #e8c1be; }
+.ottimo-admin-inbox__notice { color: #124e40; background: #edf8f3; border: 1px solid #bbded0; }
+.ottimo-admin-inbox__empty { padding: 2rem; border: 1px solid var(--color-border, #d8dee4); border-radius: .75rem; background: var(--color-surface, #fff); text-align: center; }
+.ottimo-admin-inbox__empty h2 { margin: 0 0 .5rem; }
+.ottimo-admin-inbox__empty p { margin: 0; color: var(--color-text-muted, #56616d); }
+.ottimo-admin-inbox__table-wrap { overflow-x: auto; border: 1px solid var(--color-border, #d8dee4); border-radius: .75rem; background: var(--color-surface, #fff); }
+.ottimo-admin-inbox__table { width: 100%; border-collapse: collapse; }
+.ottimo-admin-inbox__table th, .ottimo-admin-inbox__table td { padding: .9rem 1rem; text-align: left; vertical-align: middle; border-bottom: 1px solid var(--color-border, #e2e6ea); }
+.ottimo-admin-inbox__table th { font-size: .82rem; letter-spacing: .03em; text-transform: uppercase; color: var(--color-text-muted, #56616d); }
+.ottimo-admin-inbox__table tr:last-child td { border-bottom: 0; }
+.ottimo-admin-inbox__table td a { display: block; font-weight: 700; }
+.ottimo-admin-inbox__subtext { display: block; max-width: 30rem; overflow: hidden; color: var(--color-text-muted, #56616d); font-size: .82rem; text-overflow: ellipsis; white-space: nowrap; }
+.ottimo-admin-inbox__actions { display: flex; justify-content: flex-end; gap: .5rem; white-space: nowrap; }
+.ottimo-admin-inbox__sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.ottimo-admin-inbox__backdrop { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 1.25rem; background: rgb(17 24 31 / 55%); }
+.ottimo-admin-inbox__dialog { width: min(100%, 34rem); padding: 1.5rem; border: 1px solid var(--color-border, #d8dee4); border-radius: .8rem; background: var(--color-surface, #fff); box-shadow: 0 1.5rem 4rem rgb(0 0 0 / 22%); }
+.ottimo-admin-inbox__dialog h2 { margin: 0 0 .7rem; }
+.ottimo-admin-inbox__dialog p { color: var(--color-text-muted, #56616d); }
+.ottimo-admin-inbox__dialog label { display: grid; gap: .4rem; margin: 1rem 0; font-weight: 650; }
+.ottimo-admin-inbox__dialog textarea { width: 100%; resize: vertical; font: inherit; }
+.ottimo-admin-inbox__dialog-actions { display: flex; justify-content: flex-end; gap: .6rem; margin-top: 1.25rem; }
+@media (max-width: 680px) { .ottimo-admin-inbox__header { align-items: flex-start; flex-direction: column; } .ottimo-admin-inbox__actions { align-items: stretch; flex-direction: column; } }
