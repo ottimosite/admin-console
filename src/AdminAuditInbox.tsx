@@ -102,7 +102,7 @@ export function AdminAuditInbox({ endpoint = DEFAULT_ENDPOINT }: AdminAuditInbox
       <header className="ottimo-admin-inbox__header">
         <div>
           <span className="eyebrow">Paid audit review</span>
-          <h1 id="ottimo-admin-inbox-title">Requests awaiting approval</h1>
+          <h2 id="ottimo-admin-inbox-title">Requests awaiting approval</h2>
           <p>Payment is verified before a request appears here. Approving it creates work for an audit worker.</p>
         </div>
         <button className="ottimo-admin-inbox__refresh" type="button" onClick={() => void load()} disabled={loading}>
